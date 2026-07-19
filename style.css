@@ -1,0 +1,85 @@
+/* Page styling */
+body { margin: 0; background-color: #f4f4f4; color: #222222; font-family: Arial, Helvetica, sans-serif; }
+
+/* Header */
+header { padding: 25px; background-color: #111111; border-bottom: 5px solid #e2231a; color: white; text-align: center; }
+
+header h1 { margin: 0 0 20px; }
+
+/* Navigation using Flexbox */
+nav { display: flex; justify-content: center; gap: 30px; }
+
+nav a { color: white; font-weight: bold; text-decoration: none; }
+
+nav a:hover { color: #e2231a; }
+
+/* Hero section using Flexbox */
+.hero { display: flex; justify-content: space-between; align-items: center; padding: 60px 8%; background-color: #2b2b2b; color: white; }
+
+.hero-text { width: 48%; }
+
+.hero-text h2 { font-size: 42px; }
+
+.hero-text p { font-size: 18px; line-height: 1.6; }
+
+.small-title { color: #e2231a; font-size: 14px; font-weight: bold; }
+
+.button { display: inline-block; margin-top: 15px; padding: 12px 20px; background-color: #e2231a; border: 2px solid #e2231a; color: white; font-weight: bold; text-decoration: none; }
+
+.button:hover { background-color: white; color: #e2231a; }
+
+/* Positioned image badge */
+.hero-image-box { position: relative; width: 45%; }
+
+.hero-image { width: 100%; border: 4px solid #555555; }
+
+.badge { position: absolute; top: -15px; right: -10px; padding: 8px 14px; background-color: #e2231a; border: 2px solid white; color: white; font-weight: bold; }
+
+/* General section styling */
+section { padding: 55px 8%; }
+
+section h2 { font-size: 34px; }
+
+/* About section */
+.about-section { max-width: 1100px; margin: 40px auto; background-color: white; border-left: 6px solid #e2231a; }
+
+/* Floated image */
+.float-image { float: left; width: 330px; margin: 0 30px 20px 0; padding: 6px; border: 3px solid #222222; }
+
+.about-section p { font-size: 17px; line-height: 1.7; }
+
+.about-section::after { content: ""; display: block; clear: both; }
+
+/* Specifications section */
+.specifications-section { background-color: #dddddd; text-align: center; }
+
+/* Card layout using Flexbox */
+.card-container { display: flex; justify-content: center; gap: 25px; margin-top: 30px; flex-wrap: wrap; }
+
+.card { position: relative; width: 280px; padding: 25px; background-color: white; border: 2px solid #999999; text-align: left; }
+
+.card:hover { border-color: #e2231a; }
+
+.card h3 { color: #e2231a; font-size: 24px; }
+
+.card li { margin-bottom: 10px; }
+
+.featured-card { border-top: 6px solid #e2231a; }
+
+.upgrade-badge { position: absolute; top: 10px; right: 10px; padding: 5px 8px; background-color: #e2231a; color: white; font-size: 12px; font-weight: bold; }
+
+/* Reasons section */
+.reasons-section { background-color: white; text-align: center; }
+
+.reason-container { display: flex; justify-content: center; gap: 25px; margin-top: 30px; flex-wrap: wrap; }
+
+.reason { width: 280px; padding: 20px; border: 2px solid #dddddd; }
+
+.reason h3 { color: #e2231a; }
+
+.reason p { line-height: 1.6; }
+
+/* Footer */
+footer { display: flex; justify-content: space-between; padding: 25px 8%; background-color: #111111; border-top: 5px solid #e2231a; color: white; }
+
+footer p { margin: 0; }
